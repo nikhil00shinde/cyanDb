@@ -1,0 +1,21 @@
+{
+  "name": "Java Spring Boot Dev Container",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+
+  "customizations": {
+    "vscode": {
+       "extensions": [
+        "vscjava.vscode-java-pack",
+        "vmware.vscode-spring-boot",
+        "vscjava.vscode-spring-initializr",
+        "vscjava.vscode-maven",
+        "redhat.java"
+      ]
+    }
+  },
+
+  "forwardPorts": [8080, 8081],
+
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y maven && java -version && mvn -version",
+  "remoteUser": "vscode"
+}
